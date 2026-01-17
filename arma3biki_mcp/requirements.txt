@@ -1,0 +1,17 @@
+# Core Dependencies
+# ==============================================================================
+
+# MCP Protocol Implementation
+mcp>=0.1.0
+
+# Development & Testing
+# ==============================================================================
+
+# Note: sqlite3 is included in Python 3.9+ standard library
+# No additional package needed for sqlite3
+
+# Optional for development:
+# pytest>=7.0.0      # For testing
+# black>=22.0.0      # For code formatting
+# flake8>=4.0.0      # For linting
+# mypy>=0.950        # For type checking

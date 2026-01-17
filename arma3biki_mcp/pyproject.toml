@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arma3-sqf-mcp"
+version = "1.0.0"
+description = "MCP Server for Arma 3 SQF scripting with 4,766+ verified commands"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Arma 3 SQF MCP Contributors"}
+]
+keywords = [
+    "arma3",
+    "sqf",
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "scripting",
+    "database"
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: English",
+    "Operating System :: MacOS :: MacOS 9.2.1",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Games/Entertainment :: First Person Shooters",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+requires-python = ">=3.9"
+dependencies = [
+    "mcp>=0.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=22.0.0",
+    "flake8>=4.0.0",
+    "mypy>=0.950",
+]
+
+[project.urls]
+Homepage = "https://github.com/your-username/arma3-scripting-mcp"
+Repository = "https://github.com/your-username/arma3-scripting-mcp.git"
+Documentation = "https://github.com/your-username/arma3-scripting-mcp#readme"
+Issues = "https://github.com/your-username/arma3-scripting-mcp/issues"
+
+[tool.setuptools]
+packages = ["services"]
+
+[tool.black]
+line-length = 100
+target-version = ["py39"]
+
+[tool.mypy]
+python_version = "3.9"
+warn_return_any = true
+warn_unused_configs = true
